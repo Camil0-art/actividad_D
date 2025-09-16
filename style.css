@@ -1,0 +1,67 @@
+
+    div p {
+      color: blue;
+      font-weight: bold;
+    }
+
+    
+    h2 + p {
+      text-decoration: underline;
+    }
+
+    
+    h2 ~ p {
+      font-style: italic;
+      text-align: center;
+    }
+
+
+    .container {
+      display: flex; 
+      gap: 20px;
+    }
+
+    
+    .sidebar {
+      flex: 1;
+      background-color: #cce5ff;
+      padding: 15px;
+      border: 2px solid #0056b3;
+    }
+
+    
+    .content {
+      flex: 3;
+      background-color: #e2f0d9;
+      padding: 20px;
+      border: 2px solid #2e7d32;
+    }
+
+    
+    .content section {
+      margin-bottom: 15px;
+      padding: 10px;
+      border: 1px dashed #4caf50;
+      background-color: #a11f1f;
+    }
+
+
+.punto5 nav ul >li + li a {
+    border-left: 4px solid black;
+    padding-left: 10px;}
+
+
+  .punto6 .tarjeta > h3 + p {
+    margin-top: 0%;
+    color: rgb(65, 65, 9);
+}
+
+.punto6 .tarjeta > p ~ button {
+    margin-top: 0%;
+    color: beige;
+    background: aquamarine;
+    color: azure;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+}
